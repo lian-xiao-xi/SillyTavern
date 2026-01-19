@@ -2151,7 +2151,7 @@ router.post('/generate', async function (request, response) {
         } else if (request.body.chat_completion_source === CHAT_COMPLETION_SOURCES.ZENMUX) {
             apiUrl = API_ZENMUX;
             apiKey = readSecret(request.user.directories, SECRET_KEYS.ZENMUX);
-            headers = { "anthropic-version": "2023-06-01" };
+            headers = { 'anthropic-version': '2023-06-01' };
             bodyParams = {};
             request.body.json_schema
                 ? setJsonObjectFormat(bodyParams, request.body.messages, request.body.json_schema)
