@@ -5684,7 +5684,7 @@ function toggleChatCompletionForms() {
     else if (oai_settings.chat_completion_source == chat_completion_sources.OPENROUTER) {
         $('#model_openrouter_select').trigger('change');
     }
-    else if (oai_settings.chat_completion_source == chat_completion_sources.OPENROUTER) {
+    else if (oai_settings.chat_completion_source == chat_completion_sources.ZENMUX) {
         $('#model_zenmux_select').trigger('change');
     }
     else if (oai_settings.chat_completion_source == chat_completion_sources.AI21) {
